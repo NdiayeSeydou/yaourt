@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="cupcake">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oh My Yaourt ! - Le Bar à Yaourt Moderne de Sébénikoro</title>
+    <!-- Tailwind CSS et DaisyUI via CDN (Utilisation de styles autonomes pour maquette locale complète) -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Palettes personnalisées blanc, rose tendre et bleu ciel doux pour Oh My Yaourt */
+        .bg-gradient-soft {
+            background: linear-gradient(135deg, #fff5f5 0%, #edf2f7 100%);
+        }
+        .text-gradient {
+            background: linear-gradient(45deg, #ec4899, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-gradient-soft min-h-screen font-sans text-slate-700">
+
+    <!-- BARRE DE NAVIGATION -->
+    <div class="navbar bg-white/80 backdrop-blur-md sticky top-0 z-50 px-4 lg:px-12 shadow-sm">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden text-pink-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /></svg>
+                </div>
+                <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow-lg bg-base-100 rounded-box w-52 text-slate-700">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#concept">Le Concept</a></li>
+                    <li><a href="#menu">Notre Carte</a></li>
+                    <li><a href="#impact">Notre Impact</a></li>
+                    <li><a href="#contact">Trouver la Boutique</a></li>
+                </ul>
+            </div>
+            <a class="text-xl lg:text-2xl font-black tracking-wider text-pink-500 flex items-center gap-2">
+                🍦 <span class="text-gradient">OH MY YAOURT !</span>
+            </a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1 font-medium gap-2">
+                <li><a href="#accueil" class="hover:text-pink-500 transition-colors">Accueil</a></li>
+                <li><a href="#concept" class="hover:text-pink-500 transition-colors">Le Concept</a></li>
+                <li><a href="#menu" class="hover:text-pink-500 transition-colors">Notre Carte</a></li>
+                <li><a href="#impact" class="hover:text-pink-500 transition-colors">Impact Local</a></li>
+                <li><a href="#contact" class="hover:text-pink-500 transition-colors">Sébénikoro</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+            <a href="#menu" class="btn btn-sm lg:btn-md bg-pink-500 hover:bg-pink-600 border-none text-white shadow-md shadow-pink-200 rounded-full px-6">Commander</a>
+        </div>
+    </div>
+
+    <!-- BANNER / HERO SECTION -->
+    <div id="accueil" class="hero min-h-[85vh] px-4 lg:px-12 py-12">
+        <div class="hero-content flex-col lg:flex-row-reverse gap-12 max-w-7xl">
+            <!-- Emplacement Visuel Stylisé de l'App Store / Vitrine Web -->
+            <div class="w-full lg:w-1/2 flex justify-center relative">
+                <div class="absolute inset-0 bg-gradient-to-tr from-pink-300 to-blue-300 rounded-full filter blur-3xl opacity-30 animate-pulse"></div>
+                <!-- SVG Illustrant magnifiquement le yaourt artisanal moderne -->
+                <svg viewBox="0 0 500 500" class="w-full max-w-[400px] relative z-10 drop-shadow-2xl">
+                    <defs>
+                        <linearGradient id="yogurtGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#fff0f5;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#f472b6;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Coupe à Frozen Yogurt -->
+                    <path d="M 100 380 Q 250 420 400 380 L 370 180 L 130 180 Z" fill="url(#blueGrad)" opacity="0.15" />
+                    <path d="M 120 370 Q 250 405 380 370 L 355 200 L 145 200 Z" fill="url(#yogurtGrad)" />
+                    <!-- Crème Glacée Rose Tendre Remontante -->
+                    <path d="M 145 200 Q 120 160 180 150 Q 220 140 250 110 Q 280 140 320 150 Q 380 160 355 200 Z" fill="url(#pinkGrad)" />
+                    <path d="M 210 150 Q 250 130 250 110 Q 250 80 270 60 Q 280 80 280 110 Z" fill="#ffffff" opacity="0.6" />
+                    <!-- Toppings Illustratifs : Éclats de mangue et baies -->
+                    <circle cx="180" cy="180" r="14" fill="#fbbf24" />
+                    <circle cx="320" cy="175" r="12" fill="#fbbf24" />
+                    <path d="M 230 160 Q 240 150 250 165 Z" fill="#b91c1c" stroke="#b91c1c" stroke-width="6" stroke-linecap="round" />
+                    <circle cx="280" cy="180" r="10" fill="#d97706" />
+                    <!-- Cuillère Moderne -->
+                    <path d="M 330 140 L 420 50 Q 440 40 450 60 Q 440 80 410 80 L 340 160 Z" fill="#94a3b8" />
+                </svg>
+            </div>
+            <!-- Contenu textuel d'accroche -->
+            <div class="w-full lg:w-1/2 text-center lg:text-left">
+                <div class="badge bg-pink-100 text-pink-600 border-none font-bold px-4 py-3 mb-4 rounded-full">🍦 Premier Yogurt Bar de Sébénikoro</div>
+                <h1 class="text-4xl lg:text-6xl font-black tracking-tight leading-none mb-6">
+                    Le yaourt artisanal d'exception, <br><span class="text-gradient">100% Malien.</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 max-w-lg mx-auto lg:mx-0">
+                    Découvrez une fusion unique entre la fraîcheur moderne du Frozen Yogurt et l'authenticité de nos saveurs locales : Baobab, Bissap, Mangue ou Dattes. Fait avec amour à Bamako.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                    <a href="#menu" class="btn bg-pink-500 hover:bg-pink-600 text-white border-none rounded-full px-8 shadow-lg shadow-pink-200">Découvrir la carte</a>
+                    <a href="#concept" class="btn btn-outline border-2 border-blue-400 text-blue-500 hover:bg-blue-50 hover:border-blue-400 rounded-full px-8">Notre concept</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTIONS CONCEPT & CARACTÉRISTIQUES -->
+    <div id="concept" class="bg-white py-20 px-4 lg:px-12">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-xs uppercase tracking-widest font-bold text-blue-500 mb-2">Une Expérience Unique</h2>
+                <p class="text-3xl lg:text-4xl font-extrabold text-slate-900">Pourquoi vous allez succomber à Oh My Yaourt !</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Carte 1 -->
+                <div class="card bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-2xl bg-pink-100 flex items-center justify-center text-2xl mb-6">🇲🇱</div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-900">Filière Lait Frais Local</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Nous collectons notre lait chaque matin directement auprès des coopératives d'éleveurs maliens. Zéro poudre importée, 100% de fraîcheur naturelle.</p>
+                </div>
+                <!-- Carte 2 -->
+                <div class="card bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-2xl bg-blue-100 flex items-center justify-center text-2xl mb-6">✨</div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-900">Concept Personnalisable</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Composez le pot de vos rêves ! Choisissez votre base de yaourt ou de Frozen Yogurt, puis ajoutez vos toppings préférés (fruits frais, coulis maison, brisures d'arachide).</p>
+                </div>
+                <!-- Carte 3 -->
+                <div class="card bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-xl transition-all duration-300">
+                    <div class="w-12 h-12 rounded-2xl bg-yellow-100 flex items-center justify-center text-2xl mb-6">🍯</div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-900">Saveurs Exclusives</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Une célébration de nos terroirs : le velouté du miel combiné au baobab, la vivacité du gingembre mariée à la douceur de la mangue de saison.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LE MENU INTERACTIF AVEC PLACEHOLDERS PHOTOS MAGNIFIQUES -->
+    <div id="menu" class="py-20 px-4 lg:px-12 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-xs uppercase tracking-widest font-bold text-pink-500 mb-2">Notre Collection Gourmande</h2>
+            <p class="text-3xl lg:text-4xl font-extrabold text-slate-900">La Carte "Oh My Yaourt !"</p>
+            <p class="text-slate-500 mt-2">Des créations saines et gourmandes adaptées à toutes les envies de votre journée.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <!-- Item 1: Frozen Yogurt -->
+            <div class="card bg-white rounded-3xl shadow-md overflow-hidden hover:shadow-xl transition-all border border-slate-100">
+                <div class="h-48 bg-pink-100 flex items-center justify-center text-6xl relative">
+                    🍦
+                    <span class="absolute top-3 right-3 badge bg-pink-500 text-white border-none text-xs font-bold px-3 py-2">Vedette</span>
+                </div>
+                <div class="p-6">
+                    <h4 class="font-bold text-lg text-slate-900">Le Frozen Yogurt</h4>
+                    <p class="text-xs text-slate-500 mt-1 mb-4">Yaourt glacé léger 0% de matière grasse, aérien et intensément rafraîchissant.</p>
+                    <div class="flex items-center justify-between mt-auto">
+                        <span class="font-black text-pink-600 text-lg">1 500 FCFA</span>
+                        <button class="btn btn-sm btn-circle bg-slate-100 hover:bg-pink-500 hover:text-white border-none text-slate-700">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2: Bowl Gourmand -->
+            <div class="card bg-white rounded-3xl shadow-md overflow-hidden hover:shadow-xl transition-all border border-slate-100">
+                <div class="h-48 bg-blue-100 flex items-center justify-center text-6xl">🥣</div>
+                <div class="p-6">
+                    <h4 class="font-bold text-lg text-slate-900">Le Bowl Baobab-Miel</h4>
+                    <p class="text-xs text-slate-500 mt-1 mb-4">Base yaourt onctueux brassé, poudre de pain de singe (bouye), miel pur du Mali et granola.</p>
+                    <div class="flex items-center justify-between mt-auto">
+                        <span class="font-black text-blue-600 text-lg">2 500 FCFA</span>
+                        <button class="btn btn-sm btn-circle bg-slate-100 hover:bg-blue-500 hover:text-white border-none text-slate-700">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3: Yaourt à Boire Mangue -->
+            <div class="card bg-white rounded-3xl shadow-md overflow-hidden hover:shadow-xl transition-all border border-slate-100">
+                <div class="h-48 bg-yellow-100 flex items-center justify-center text-6xl">🥛</div>
+                <div class="p-6">
+                    <h4 class="font-bold text-lg text-slate-900">Mangue-Gingembre</h4>
+                    <p class="text-xs text-slate-500 mt-1 mb-4">Boisson lactée fluide associant la douceur de la mangue du pays et l'énergie du gingembre.</p>
+                    <div class="flex items-center justify-between mt-auto">
+                        <span class="font-black text-amber-600 text-lg">600 FCFA</span>
+                        <button class="btn btn-sm btn-circle bg-slate-100 hover:bg-amber-500 hover:text-white border-none text-slate-700">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4: Bissap Coco -->
+            <div class="card bg-white rounded-3xl shadow-md overflow-hidden hover:shadow-xl transition-all border border-slate-100">
+                <div class="h-48 bg-rose-100 flex items-center justify-center text-6xl">🍹</div>
+                <div class="p-6">
+                    <h4 class="font-bold text-lg text-slate-900">Le Velouté Bissap-Coco</h4>
+                    <p class="text-xs text-slate-500 mt-1 mb-4">Yaourt onctueux marbré d'un coulis artisanal d'hibiscus rouge et de copeaux de noix de coco.</p>
+                    <div class="flex items-center justify-between mt-auto">
+                        <span class="font-black text-rose-600 text-lg">800 FCFA</span>
+                        <button class="btn btn-sm btn-circle bg-slate-100 hover:bg-rose-500 hover:text-white border-none text-slate-700">+</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- SECTIONS ENCADRÉS IMPACT LOCAL -->
+    <div id="impact" class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-16 px-4 lg:px-12 my-12 rounded-[2.5rem] max-w-7xl mx-auto shadow-xl">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-8 p-4 lg:p-8">
+            <div class="lg:max-w-xl text-center lg:text-left">
+                <h3 class="text-xs uppercase font-extrabold tracking-widest text-blue-200 mb-2">Notre Engagement Citoyen</h3>
+                <p class="text-3xl font-black mb-4">Soutenir les éleveurs maliens et réinventer notre économie circulaire.</p>
+                <p class="text-blue-100 text-sm leading-relaxed">
+                    Chaque fois que vous dégustez un produit Oh My Yaourt !, vous participez directement à la juste rémunération des éleveurs laitiers de la périphérie de Bamako et soutenez la transformation artisanale des fruits de nos coopératives agricoles nationales.
+                </p>
+            </div>
+            <div class="stats bg-white/10 backdrop-blur-md border-none text-white shadow-lg w-full lg:w-auto grid grid-cols-2 sm:grid-cols-3 gap-2">
+                <div class="stat p-4 text-center">
+                    <div class="stat-value text-2xl lg:text-3xl font-black text-yellow-300">100%</div>
+                    <div class="stat-title text-white/80 text-xs mt-1">Lait Local Frais</div>
+                </div>
+                <div class="stat p-4 text-center">
+                    <div class="stat-value text-2xl lg:text-3xl font-black text-pink-300">0%</div>
+                    <div class="stat-title text-white/80 text-xs mt-1">Additif Chimique</div>
+                </div>
+                <div class="stat p-4 text-center col-span-2 sm:col-span-1">
+                    <div class="stat-value text-2xl lg:text-3xl font-black text-emerald-300">+50</div>
+                    <div class="stat-title text-white/80 text-xs mt-1">Éleveurs Soutenus</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT ET LOCALISATION (SÉBÉNIKORO) -->
+    <div id="contact" class="bg-white py-20 px-4 lg:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            
+            <div>
+                <span class="badge bg-blue-100 text-blue-600 font-bold border-none mb-3">Venez nous voir !</span>
+                <h2 class="text-3xl lg:text-4xl font-extrabold text-slate-900 mb-6">Notre premier point de vente physique à Sébénikoro</h2>
+                <p class="text-slate-600 mb-6">
+                    Situé idéalement sur le goudron principal (Axe Bamako-Guinée), notre boutique climatisée vous offre un espace moderne, convivial et totalement connecté pour vos pauses gourmandes en famille ou entre amis.
+                </p>
+                
+                <div class="space-y-4 font-medium text-slate-700">
+                    <div class="flex items-center gap-3">
+                        <span class="text-xl">📍</span> <span>Sébénikoro, Route Principale, Commune IV, Bamako, Mali</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-xl">📞</span> <span>+223 70 00 00 00 / +223 60 00 00 00</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-xl">✉️</span> <span>contact@ohmyyaourt.ml</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-xl">🕒</span> <span>Ouvert 7j/7 — de 10h00 à 22h00 (Minuit le weekend)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formulaire de contact / Réservation de commande -->
+            <div class="bg-slate-50 p-8 lg:p-10 rounded-[2rem] border border-slate-100 shadow-md">
+                <h3 class="text-xl font-bold text-slate-900 mb-2">Une question ou une commande spéciale ?</h3>
+                <p class="text-xs text-slate-500 mb-6">L'équipe Oh My Yaourt est à votre écoute pour vos événements (anniversaires, soutenances, cérémonies).</p>
+                
+                <form onsubmit="event.preventDefault(); alert('Merci pour votre message ! L'équipe Oh My Yaourt vous recontactera rapidement.');" class="space-y-4">
+                    <div class="form-control">
+                        <label class="label"><span class="label-text font-semibold">Nom Complet</span></label>
+                        <input type="text" placeholder="Ex: Aïssata Kébé" class="input input-bordered bg-white rounded-xl focus:outline-none focus:border-pink-500 w-full" required />
+                    </div>
+                    <div class="form-control">
+                        <label class="label"><span class="label-text font-semibold">Numéro de Téléphone (WhatsApp)</span></label>
+                        <input type="tel" placeholder="Ex: +223 77 12 34 56" class="input input-bordered bg-white rounded-xl focus:outline-none focus:border-pink-500 w-full" required />
+                    </div>
+                    <div class="form-control">
+                        <label class="label"><span class="label-text font-semibold">Votre Message ou Commande</span></label>
+                        <textarea placeholder="Décrivez votre besoin ici..." class="textarea textarea-bordered bg-white rounded-xl focus:outline-none focus:border-pink-500 h-24 w-full" required></textarea>
+                    </div>
+                    <button type="submit" class="btn bg-pink-500 hover:bg-pink-600 text-white border-none w-full rounded-xl mt-4 shadow-md shadow-pink-200">Envoyer le message</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- PIED DE PAGE (FOOTER) AVEC CRÉDITS DE L'ÉQUIPE -->
+    <footer class="bg-slate-900 text-slate-400 py-12 px-4 lg:px-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
+            <div>
+                <p class="text-white font-bold text-lg">🍦 Oh My Yaourt !</p>
+                <p class="text-xs mt-1 text-slate-500">Projet entrepreneurial et citoyen malien. Tous droits réservés &copy; 2026.</p>
+            </div>
+            
+            <!-- Mention des membres du groupe -->
+            <div class="text-xs max-w-md bg-white/5 p-4 rounded-xl border border-white/10">
+                <span class="text-white font-semibold block mb-1">Équipe de Réalisation & Développement :</span>
+                Aïssata Kébé &bull; Fatoumata Kôné &bull; Mousodje Bah &bull; Aïssata Doumbia &bull; Youssouf Abdou
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
